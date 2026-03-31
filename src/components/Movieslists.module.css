@@ -1,0 +1,7 @@
+.boss {
+    border: 1px solid black;
+    background-color: rgba(13, 14, 17, 0.123);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 14px;
+}
